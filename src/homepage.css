@@ -48,11 +48,21 @@ body {
 }
 
 .home a {
-  color: inherit;
+  color: #0b57d0;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.home a:visited {
+  color: #5e2b8a;
 }
 
 .home a:hover {
-  color: #111111;
+  color: #0842a0;
+}
+
+.home a:visited:hover {
+  color: #4a2c82;
 }
 
 .home a:focus-visible {
