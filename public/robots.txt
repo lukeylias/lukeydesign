@@ -1,0 +1,15 @@
+# Archived portfolio media is kept in the repository but omitted from
+# the published build. These rules stop old asset URLs being crawled.
+
+User-agent: *
+Allow: /favicon.svg
+Allow: /icons/moustache-face-favicon-32.png
+Allow: /icons/moustache-face-favicon-64.png
+Allow: /icons/moustache-face-apple-touch-180.png
+Disallow: /images/
+Disallow: /videos/
+Disallow: /icons/
+Disallow: /icons.svg
+Disallow: /assets/me.jpg
+Disallow: /assets/meatnib.jpeg
+Disallow: /assets/Offers-Landing-Page.jpg
