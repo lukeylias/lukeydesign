@@ -47,6 +47,19 @@ body {
   text-wrap: pretty;
 }
 
+.home a {
+  color: inherit;
+}
+
+.home a:hover {
+  color: #111111;
+}
+
+.home a:focus-visible {
+  outline: 2px solid #222222;
+  outline-offset: 3px;
+}
+
 @media (max-width: 40rem) {
   body {
     padding: 1rem 0.75rem 2rem;
