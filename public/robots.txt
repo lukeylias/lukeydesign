@@ -2,10 +2,8 @@
 # the published build. These rules stop old asset URLs being crawled.
 
 User-agent: *
-Allow: /favicon.svg
-Allow: /icons/moustache-face-favicon-32.png
-Allow: /icons/moustache-face-favicon-64.png
-Allow: /icons/moustache-face-apple-touch-180.png
+Disallow: /favicon.ico
+Disallow: /favicon.svg
 Disallow: /images/
 Disallow: /videos/
 Disallow: /icons/
