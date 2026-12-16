@@ -21,7 +21,10 @@ export default function HomePage() {
     <main className="home">
       <h1>Luke Ylias</h1>
       <p>
-        Hello! I'm Luke, a Senior Product Designer based in Newcastle, Australia. I focus on experimentation, AI and product strategy, and I'm hands-on with code, building tools that help me take ideas further.
+        Hello! I'm Luke, a Senior Product Designer based in Newcastle, Australia.
+      </p>
+      <p>
+        I focus on experimentation, AI and product strategy, and I'm hands-on with code, building tools that help me take ideas further.
       </p>
       <p>
         Accessibility and design systems have also been consistent parts of my work.
@@ -33,7 +36,7 @@ export default function HomePage() {
         My projects and case studies are available upon request.
       </p>
       <p>
-        <a href="mailto:hello@lukeylias.com">hello@lukeylias.com</a>
+        If you'd like to get in touch, please email me at <a href="mailto:hello@lukeylias.com">hello@lukeylias.com</a>
       </p>
     </main>
   );
