@@ -33,7 +33,7 @@ export default function HomePage() {
         My projects and case studies are available upon request.
       </p>
       <p>
-        <a href="mailto:hello@lukeylias.com">hello@lukeylias.com</a>
+        If you'd like to get in touch, please email me at <a href="mailto:hello@lukeylias.com">hello@lukeylias.com</a>
       </p>
     </main>
   );
