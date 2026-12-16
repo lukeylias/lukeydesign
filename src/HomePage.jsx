@@ -24,7 +24,10 @@ export default function HomePage() {
         Hello! I'm Luke, a Senior Product Designer based in Newcastle, Australia. I focus on experimentation, AI and product strategy, and I'm hands-on with code, building tools that help me take ideas further.
       </p>
       <p>
-        My work spans experimentation, product strategy and delivery, with AI and code as part of the day-to-day process. Accessibility and design systems have also been consistent parts of my work.
+        Accessibility and design systems have also been consistent parts of my work.
+      </p>
+      <p>
+        In my spare time, I like to play games and build my own.
       </p>
       <p>
         My projects and case studies are available upon request.
